@@ -1,108 +1,236 @@
+
+<!-- ═══════════════════════════════════════════════════════════ -->
+<!--                    AADI / PROFILE README                    -->
+<!-- ═══════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-# Aaditya Koundal
+<a href="https://my-portfolio-tau-five-68.vercel.app">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:111827,50:172554,100:312e81&text=AADITYA%20KOUNDAL&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%20%E2%80%A2%20%20MERN%20STACK&descSize=15&descAlignY=63&animation=fadeIn" />
+</a>
 
-### Full-Stack Developer · MERN Stack
+<br/>
 
-I build web applications with thoughtful interfaces, reliable APIs, and practical backend systems.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=900&color=818CF8&center=true&vCenter=true&width=600&lines=Building+interfaces+that+feel+right.;Engineering+backends+that+scale.;Learning+systems%2C+one+layer+at+a+time." />
 
-<p>
-  <a href="https://github.com/aaditya-112">
-    <img src="https://img.shields.io/badge/GitHub-aaditya--112-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aaditya-koundal-b598a237b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+<br/><br/>
+
+<a href="https://my-portfolio-tau-five-68.vercel.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/aaditya-koundal-b598a237b">
+<img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+<a href="https://github.com/aaditya-112">
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>BASED IN INDIA &nbsp;·&nbsp; OPEN TO LEARNING & BUILDING</sub>
 
 </div>
 
 ---
 
-## A little about me
-
-I'm a web developer focused on the **MERN stack**, currently pursuing my MCA and working with modern JavaScript technologies.
-
-I enjoy taking an idea from a rough concept to a working product — designing the UI, building APIs, connecting databases, and making the pieces work together.
-
-- **Currently working with:** React, TypeScript, Node.js, Express.js, MongoDB, and Redis
-- **Exploring:** Backend architecture, system design, performance, and scalable application patterns
-- **Learning mindset:** Understand the fundamentals, build something real, then improve it.
-- **Based in:** India
-
-## Things I've built
-
-A few projects that represent what I enjoy building.
+## 01 / THE DEVELOPER
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Streamify</h3>
-      <p>A language-exchange application with messaging and video calling, built to help people connect and practice languages.</p>
-      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB · Stream · React Query</p>
-      <a href="https://github.com/aaditya-112/streamfy">Source code ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Real-Time Chat App</h3>
-      <p>A real-time chat application with direct messaging, Socket.IO communication, and JWT-based authentication.</p>
-      <p><strong>Stack:</strong> React · Node.js · Express · Socket.IO · MongoDB</p>
-      <a href="https://github.com/aaditya-112/chat-app">Source code ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>To-Do App</h3>
-      <p>A task-management application with protected routes and token-based authentication.</p>
-      <p><strong>Stack:</strong> React · JavaScript · JWT · DaisyUI</p>
-      <a href="https://github.com/aaditya-112/To-Do">Source code ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Developer Portfolio + AI Assistant</h3>
-      <p>A personal portfolio with a retrieval-augmented AI assistant that answers questions using portfolio information.</p>
-      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB Atlas Vector Search · Gemini</p>
-      <a href="https://github.com/aaditya-112">Explore repositories ↗</a>
-    </td>
-  </tr>
+<tr>
+<td width="65%" valign="top">
+
+### Beyond writing code.
+
+I'm Aaditya Koundal, a full-stack developer focused on building modern web applications using the MERN ecosystem.
+
+I enjoy working across the entire development lifecycle — from designing interfaces to engineering APIs, managing databases, and understanding how systems work internally.
+
+My approach is simple:
+
+**Understand → Architect → Build → Optimize.**
+
+Currently pursuing my MCA while gaining practical experience building production-oriented applications.
+
+</td>
+<td width="35%" valign="middle" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aaditya-112&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github" width="100%"/>
+
+</td>
+</tr>
 </table>
 
-## My toolkit
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,redis,git,github,vite,postman&perline=7" alt="Technologies and tools"/>
-</p>
+## 02 / SELECTED BUILDS
+
+*Some things I've designed, engineered and experimented with.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/aaditya-112/streamfy">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=aaditya-112&repo=streamfy&theme=transparent&hide_border=true"/>
+</a>
+
+### STREAMIFY / 001
+
+Language exchange platform with messaging, video calls, reactions and interactive communication features.
+
+`REACT` `NODE.JS` `MONGODB` `STREAM`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/aaditya-112/chat-app">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=aaditya-112&repo=chat-app&theme=transparent&hide_border=true"/>
+</a>
+
+### REALTIME CHAT / 002
+
+Real-time messaging application with Socket.IO communication and JWT authentication.
+
+`REACT` `EXPRESS` `SOCKET.IO` `MONGODB`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/aaditya-112/To-Do">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=aaditya-112&repo=To-Do&theme=transparent&hide_border=true"/>
+</a>
+
+### TASK MANAGER / 003
+
+Task management application with protected routes and authentication.
+
+`REACT` `JWT` `DAISYUI`
+
+</td>
+<td width="50%" valign="top">
+
+### AADI.AI / 004
+
+AI-powered portfolio assistant using Retrieval-Augmented Generation to answer questions using structured portfolio knowledge.
+
+`NODE.JS` `GEMINI` `MONGODB ATLAS` `VECTOR SEARCH`
+
+<a href="https://my-portfolio-tau-five-68.vercel.app">Explore live portfolio ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 / ENGINEERING STACK
+
+*The tools I use to turn ideas into working software.*
+
+<div align="center">
+
+### FRONTEND / INTERFACE
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" />
+
+### BACKEND / APPLICATIONS
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,redis,socketio&theme=dark" />
+
+### DATA / INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vercel&theme=dark" />
+
+</div>
 
 <details>
-  <summary><strong>More about my stack</strong></summary>
+<summary><b>EXPLORE TECHNOLOGY SPECIFICATIONS</b></summary>
 
-  | Area | Tools & technologies |
-  | --- | --- |
-  | Frontend | HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, DaisyUI |
-  | Backend | Node.js, Express.js, REST APIs, Socket.IO |
-  | Database & caching | MongoDB, Mongoose, Redis |
-  | Tools | Git, GitHub, Postman, VS Code |
-  | Currently exploring | System design, API performance, background processing, AI/RAG |
+| Layer | Technologies |
+|:---|:---|
+| Interface | React, TypeScript, JavaScript, Tailwind CSS, DaisyUI |
+| Application | Node.js, Express.js, REST APIs |
+| Communication | Socket.IO, Stream SDK |
+| Data | MongoDB, Mongoose, MySQL |
+| Caching | Redis |
+| Authentication | JWT, Clerk |
+| AI / Search | Gemini, Hugging Face, Vector Search |
+| Workflow | Git, GitHub, Postman, Vercel, Render |
 
 </details>
 
-## What I'm focusing on
+---
 
-- Writing maintainable and reusable React components.
-- Designing clean REST APIs and structuring backend applications.
-- Understanding database performance and avoiding inefficient query patterns.
-- Learning caching, queues, and practical system-design concepts.
-- Building projects that solve useful problems.
+## 04 / SYSTEM THINKING
 
-## GitHub activity
+*Beyond frameworks — understanding what happens behind the interface.*
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aaditya-112&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Aaditya's GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-112&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+```mermaid
+flowchart TD
+    A["CLIENT / REACT"] --> B["API / EXPRESS"]
+    B --> C["APPLICATION LOGIC"]
+    C --> D["MONGODB"]
+    C --> E["REDIS CACHE"]
+    C --> F["REALTIME / SOCKET.IO"]
+    C --> G["AI / RAG PIPELINE"]
 
-<img src="https://streak-stats.demolab.com?user=aaditya-112&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+    style A fill:#312e81,color:#fff,stroke:#6366f1
+    style B fill:#1e3a8a,color:#fff,stroke:#3b82f6
+    style C fill:#172554,color:#fff,stroke:#60a5fa
+    style D fill:#064e3b,color:#fff,stroke:#10b981
+    style E fill:#713f12,color:#fff,stroke:#eab308
+    style F fill:#581c87,color:#fff,stroke:#a855f7
+    style G fill:#831843,color:#fff,stroke:#ec4899
+```
+
+</div>
+
+Areas I'm actively exploring:
+
+- Database indexing and query optimization.
+- Redis caching and failure handling.
+- API architecture and scalable backend design.
+- Asynchronous processing and background jobs.
+- Authentication, authorization and security.
+- Retrieval-Augmented Generation.
+
+---
+
+## 05 / THE JOURNEY
+
+<div align="center">
+
+| PHASE | MILESTONE |
+|:---|:---|
+| 01 | BCA — Computer Applications |
+| 02 | MCA — Computer Applications *(Pursuing)* |
+| 03 | MERN Stack Development Training |
+| 04 | Full-Stack Development — Professional Experience |
+| 05 | System Design & Backend Engineering — Ongoing |
+
+</div>
+
+---
+
+## 06 / GITHUB TELEMETRY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aaditya-112&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-112&layout=compact&hide_border=true&theme=transparent" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=aaditya-112&hide_border=true&theme=transparent" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aaditya-112&bg_color=00000000&color=818cf8&line=6366f1&point=a5b4fc&area=true&hide_border=true" />
 
 </div>
 
@@ -110,12 +238,18 @@ A few projects that represent what I enjoy building.
 
 <div align="center">
 
-### Have an idea or want to collaborate?
+## LET'S BUILD SOMETHING.
 
-I'm always interested in learning, building, and connecting with other developers.
+I'm always interested in meaningful projects, new engineering challenges, and connecting with developers.
 
-<a href="https://www.linkedin.com/in/aaditya-koundal-b598a237b">Let's connect on LinkedIn ↗</a>
+<a href="https://www.linkedin.com/in/aaditya-koundal-b598a237b">
+<img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-6366f1?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<sub>Build with curiosity. Improve with every iteration.</sub>
+<br/><br/>
+
+<sub> AADI / ENGINEERED WITH CURIOSITY </sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=70&section=footer&color=0:111827,100:312e81"/>
 
 </div>
