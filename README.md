@@ -1,27 +1,121 @@
-# 💫 About Me:
-Hi, I’m Aaditya koundal > I’m a Full-Stack Developer passionate about building scalable web applications and solving complex problems with elegant code.<br>🔭 Currently working on: "streamfy " , a language exchange web app.<br><br>🌱 Learning: react , mongo, node, express<br><br>💬 Ask me about:  React, mongo, node, express, html, css, java script<br><br>📫 How to reach me: adityakoundal228@gmail.com
+<div align="center">
 
+# Aaditya Koundal
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/Y6nDDSCEE) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Aaditya-koundal) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/user32334567) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityakoundal228@gmail.com) 
+### Full-Stack Developer · MERN Stack
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Vagrant](https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aaditya-112&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aaditya-112&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-112&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build web applications with thoughtful interfaces, reliable APIs, and practical backend systems.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=aaditya-112&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p>
+  <a href="https://github.com/aaditya-112">
+    <img src="https://img.shields.io/badge/GitHub-aaditya--112-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/aaditya-koundal-b598a237b">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-6C5CE7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aaditya-112&limit=5&theme=synthwave&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=aaditya-112&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## A little about me
+
+I'm a web developer focused on the **MERN stack**, currently pursuing my MCA and working with modern JavaScript technologies.
+
+I enjoy taking an idea from a rough concept to a working product — designing the UI, building APIs, connecting databases, and making the pieces work together.
+
+- **Currently working with:** React, TypeScript, Node.js, Express.js, MongoDB, and Redis
+- **Exploring:** Backend architecture, system design, performance, and scalable application patterns
+- **Learning mindset:** Understand the fundamentals, build something real, then improve it.
+- **Based in:** India
+
+## Things I've built
+
+A few projects that represent what I enjoy building.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Streamify</h3>
+      <p>A language-exchange application with messaging and video calling, built to help people connect and practice languages.</p>
+      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB · Stream · React Query</p>
+      <a href="https://github.com/aaditya-112/streamfy">Source code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Real-Time Chat App</h3>
+      <p>A real-time chat application with direct messaging, Socket.IO communication, and JWT-based authentication.</p>
+      <p><strong>Stack:</strong> React · Node.js · Express · Socket.IO · MongoDB</p>
+      <a href="https://github.com/aaditya-112/chat-app">Source code ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>To-Do App</h3>
+      <p>A task-management application with protected routes and token-based authentication.</p>
+      <p><strong>Stack:</strong> React · JavaScript · JWT · DaisyUI</p>
+      <a href="https://github.com/aaditya-112/To-Do">Source code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer Portfolio + AI Assistant</h3>
+      <p>A personal portfolio with a retrieval-augmented AI assistant that answers questions using portfolio information.</p>
+      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB Atlas Vector Search · Gemini</p>
+      <a href="https://github.com/aaditya-112">Explore repositories ↗</a>
+    </td>
+  </tr>
+</table>
+
+## My toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,redis,git,github,vite,postman&perline=7" alt="Technologies and tools"/>
+</p>
+
+<details>
+  <summary><strong>More about my stack</strong></summary>
+
+  | Area | Tools & technologies |
+  | --- | --- |
+  | Frontend | HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, DaisyUI |
+  | Backend | Node.js, Express.js, REST APIs, Socket.IO |
+  | Database & caching | MongoDB, Mongoose, Redis |
+  | Tools | Git, GitHub, Postman, VS Code |
+  | Currently exploring | System design, API performance, background processing, AI/RAG |
+
+</details>
+
+## What I'm focusing on
+
+- Writing maintainable and reusable React components.
+- Designing clean REST APIs and structuring backend applications.
+- Understanding database performance and avoiding inefficient query patterns.
+- Learning caching, queues, and practical system-design concepts.
+- Building projects that solve useful problems.
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aaditya-112&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Aaditya's GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-112&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=aaditya-112&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Have an idea or want to collaborate?
+
+I'm always interested in learning, building, and connecting with other developers.
+
+<a href="https://www.linkedin.com/in/aaditya-koundal-b598a237b">Let's connect on LinkedIn ↗</a>
+
+<sub>Build with curiosity. Improve with every iteration.</sub>
+
+</div>
